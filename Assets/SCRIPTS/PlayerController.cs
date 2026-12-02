@@ -9,10 +9,20 @@ public class PlayerController : MonoBehaviour
     public float botheight;//Límite inferior
     public bool useArrowKeys = false;//Si da True, se usan los Arrow keys; sino, se usa W 'y' S.
 
+    public bool IA = false;
+    public GameObject ball;
+    float IAFollowTolerance = 0.5f;
+
     void Update()
     {
-        
-        movePaddle();
+        if (IA == false)
+        {
+            movePaddle();
+        }
+        else
+        {
+            MovePaddleIA();
+        }
 
     }
     void movePaddle()
@@ -32,6 +42,40 @@ public class PlayerController : MonoBehaviour
             nuevaY = botheight;
         }
         return nuevaY;
+    }
+
+    void MovePaddleIA()
+    {
+        if (ball == null)
+        {
+            return;
+        }
+
+        float direccion = 0;
+        float diferencia = ball.transform.position.y - transform.position.y;
+
+        if (diferencia > IAFollowTolerance)
+        {
+            direccion = 1;
+        }
+        else if (diferencia < -IAFollowTolerance)
+        {
+            direccion = -1;
+        }
+
+        float nuevaY = transform.position.y + (direccion * moveSpeed / 2 * Time.deltaTime);
+
+        if (nuevaY > topheight)
+        {
+            nuevaY = topheight;
+        }
+
+        if (nuevaY < botheight)
+        {
+            nuevaY = botheight;
+        }
+
+        transform.position = new Vector3(transform.position.x, nuevaY, transform.position.z);
     }
 
     float paddleDirection()

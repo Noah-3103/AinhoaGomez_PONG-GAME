@@ -157,8 +157,16 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7519262686187689209, guid: 0bd6f8457d77d244eb60cfbdb408c65a, type: 3}
-      propertyPath: useArrowKeys
+      propertyPath: IA
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7519262686187689209, guid: 0bd6f8457d77d244eb60cfbdb408c65a, type: 3}
+      propertyPath: ball
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 7519262686187689209, guid: 0bd6f8457d77d244eb60cfbdb408c65a, type: 3}
+      propertyPath: useArrowKeys
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8489878669609266653, guid: 0bd6f8457d77d244eb60cfbdb408c65a, type: 3}
       propertyPath: m_Name
