@@ -460,10 +460,10 @@ RectTransform:
   - {fileID: 2013304667}
   m_Father: {fileID: 1191095743}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.40100002, y: 0.56923497}
-  m_AnchorMax: {x: 0.59743416, y: 0.7045731}
-  m_AnchoredPosition: {x: 0.8439865, y: 0}
-  m_SizeDelta: {x: -35.1582, y: -24}
+  m_AnchorMin: {x: 0.404, y: 0.453585}
+  m_AnchorMax: {x: 0.59743416, y: 0.6207925}
+  m_AnchoredPosition: {x: 0.5065, y: -1}
+  m_SizeDelta: {x: -1.0131001, y: 0.662899}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1796153381
 MonoBehaviour:
@@ -534,7 +534,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0.7075472, b: 0.7075472, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -754,8 +754,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281479730
-  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+    rgba: 4281150825
+  m_fontColor: {r: 0.4113207, g: 0.17616943, b: 0.17616943, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -772,8 +772,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 24
-  m_fontSizeBase: 24
+  m_fontSize: 47.3
+  m_fontSizeBase: 47.3
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -892,11 +892,11 @@ SpriteRenderer:
   m_SortingOrder: -100
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1181855691, guid: 27055aad23443fe48b8046a82aa92e3c, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.40941027, g: 0.4566037, b: 0.3368529, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
-  m_Size: {x: 51.269638, y: 20.318233}
+  m_Size: {x: 22.217262, y: 12.193412}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -911,7 +911,7 @@ Transform:
   m_GameObject: {fileID: 2027227054}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -24.0492, y: -9.1393, z: 0}
+  m_LocalPosition: {x: -11.2465, y: -6.1848, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
